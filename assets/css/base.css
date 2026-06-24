@@ -1,0 +1,113 @@
+/* assets/css/base.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;800&display=swap');
+
+/* CSS Reset */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--color-surface-canvas);
+    color: var(--color-text-ink);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+/* Typography Classes */
+.display-hero {
+    font-size: 144px;
+    line-height: 114px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+}
+
+.display-xl {
+    font-size: 90px;
+    line-height: 84px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+}
+
+.display-lg {
+    font-size: 48px;
+    line-height: 52px;
+    font-weight: 300;
+}
+
+.display-md {
+    font-size: 40px;
+    line-height: 44px;
+    font-weight: 300;
+}
+
+.eyebrow {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.body-lg {
+    font-size: 22px;
+    line-height: 24px;
+    font-weight: 400;
+}
+
+.body-md {
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 400;
+}
+
+.body-sm {
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 400;
+}
+
+.body-sm-strong {
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 700;
+}
+
+.caption {
+    font-size: 14px;
+    line-height: 16px;
+    font-weight: 400;
+    color: var(--color-text-body);
+}
+
+/* Layout containers */
+.container {
+    width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+    padding-right: var(--space-3xl);
+    padding-left: var(--space-3xl);
+}
+
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1400px;
+        padding-right: var(--space-xl);
+        padding-left: var(--space-xl);
+    }
+}

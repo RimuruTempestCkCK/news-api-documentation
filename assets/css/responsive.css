@@ -1,0 +1,150 @@
+/* assets/css/responsive.css */
+
+/* Mobile-First defaults are for < 600px */
+.display-hero {
+    font-size: 64px;
+    line-height: 70px;
+}
+
+.display-xl {
+    font-size: 48px;
+    line-height: 52px;
+}
+
+.display-lg {
+    font-size: 32px;
+    line-height: 36px;
+}
+
+.display-md {
+    font-size: 26px;
+    line-height: 30px;
+}
+
+/* Mobile specific menu styles */
+@media (max-width: 767px) {
+    .navbar-toggle {
+        display: block;
+    }
+    
+    .navbar-menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: var(--color-surface-ink);
+        padding: var(--space-xl) var(--space-3xl);
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        gap: var(--space-lg);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+    
+    .navbar-menu.open {
+        display: flex;
+    }
+    
+    .navbar-menu li {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .navbar-menu a {
+        display: block;
+        padding: var(--space-sm) 0;
+        font-size: 18px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
+
+/* Tablet (600px - 1023px) */
+@media (min-width: 600px) {
+    .display-hero {
+        font-size: 90px;
+        line-height: 96px;
+    }
+
+    .display-xl {
+        font-size: 64px;
+        line-height: 70px;
+    }
+
+    .display-lg {
+        font-size: 40px;
+        line-height: 44px;
+    }
+
+    .display-md {
+        font-size: 32px;
+        line-height: 36px;
+    }
+
+    .article-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-2-col {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-3-col {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop (1024px) */
+@media (min-width: 1024px) {
+    .display-hero {
+        font-size: 126px;
+        line-height: 120px;
+    }
+
+    .display-xl {
+        font-size: 80px;
+        line-height: 84px;
+    }
+
+    .display-lg {
+        font-size: 48px;
+        line-height: 52px;
+    }
+
+    .display-md {
+        font-size: 40px;
+        line-height: 44px;
+    }
+
+    .grid-3-col {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .split-layout {
+        flex-direction: row;
+    }
+
+    .sidebar {
+        width: 280px;
+        flex-shrink: 0;
+    }
+}
+
+/* Large Desktop / Ultra-wide (1400px) */
+@media (min-width: 1400px) {
+    .display-hero {
+        font-size: 144px;
+        line-height: 114px;
+    }
+
+    .display-xl {
+        font-size: 90px;
+        line-height: 84px;
+    }
+
+    .article-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

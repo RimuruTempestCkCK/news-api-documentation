@@ -1,0 +1,10 @@
+# news-api-documentation ignore files
+.env
+cache/*.json
+logs/*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+DEPLOYMENT
+DEVELOPMENT

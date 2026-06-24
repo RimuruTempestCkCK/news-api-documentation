@@ -1,0 +1,116 @@
+/* assets/css/layout.css */
+
+/* Hero Bands */
+.hero-band-dark, .hero-band-red {
+    padding: var(--space-3xl) var(--space-3xl);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    min-height: 380px;
+}
+
+.hero-band-dark {
+    background-color: var(--color-surface-ink);
+    color: var(--color-text-on-dark);
+}
+
+.hero-band-red {
+    background-color: var(--color-brand-red);
+    color: var(--color-text-on-dark);
+}
+
+.hero-content {
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-lg);
+    z-index: 2;
+}
+
+.hero-content .display-hero {
+    margin-bottom: var(--space-xs);
+}
+
+.hero-content p {
+    color: rgba(255, 255, 255, 0.85);
+    max-width: 650px;
+}
+
+.hero-content .btn {
+    margin-top: var(--space-md);
+}
+
+/* Grids & Layout Containers */
+.section {
+    padding: var(--space-3xl) 0;
+}
+
+.section-header {
+    margin-bottom: var(--space-2xl);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.section-header h2 {
+    color: var(--color-text-ink);
+}
+
+.section-header p {
+    color: var(--color-text-body);
+}
+
+.article-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+}
+
+.grid-2-col {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+}
+
+.grid-3-col {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+}
+
+/* Side-by-side or split layout (e.g. Explorer, Documentation sidebar) */
+.split-layout {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2xl);
+}
+
+.sidebar {
+    width: 100%;
+}
+
+.main-content {
+    flex: 1;
+}
+
+/* Flex alignment classes */
+.flex-row {
+    display: flex;
+    flex-direction: row;
+    gap: var(--space-md);
+}
+
+.flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gap-sm { gap: var(--space-sm); }
+.gap-md { gap: var(--space-md); }
+.gap-lg { gap: var(--space-lg); }
+.gap-xl { gap: var(--space-xl); }
